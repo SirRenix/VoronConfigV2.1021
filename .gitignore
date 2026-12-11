@@ -3,3 +3,5 @@ adxl_results/belts/*.csv
 adxl_results/vibrations/*.tar.gz
 telegram_config.conf
 printer-*.cfg
+.moonraker.conf.bkp
+*.secrets
